@@ -1,0 +1,1226 @@
+{
+  "cell_lines": {
+    "A375": {
+      "driver": "BRAF V600E",
+      "total_signatures": 27503,
+      "drug_coverage": {
+        "Vemurafenib": {
+          "found": true,
+          "n_signatures": 26,
+          "doses": [
+            "0.04 um",
+            "0.12 um",
+            "0.37 um",
+            "1.11 um",
+            "10 \u00b5M",
+            "10.0 um",
+            "100 nM",
+            "3 \u00b5M",
+            "3.33 um",
+            "500 nM"
+          ],
+          "times": [
+            "24 h",
+            "6 h"
+          ],
+          "priority": "critical",
+          "mechanism": "BRAF inhibitor"
+        },
+        "Dabrafenib": {
+          "found": true,
+          "n_signatures": 20,
+          "doses": [
+            "0.04 um",
+            "0.12 um",
+            "0.37 um",
+            "1.11 um",
+            "10 \u00b5M",
+            "10.0 um",
+            "100 nM",
+            "3 \u00b5M",
+            "3.33 um",
+            "500 nM"
+          ],
+          "times": [
+            "24 h",
+            "6 h"
+          ],
+          "priority": "critical",
+          "mechanism": "BRAF inhibitor"
+        },
+        "Encorafenib": {
+          "found": true,
+          "n_signatures": 6,
+          "doses": [
+            "0.04 um",
+            "0.12 um",
+            "0.37 um",
+            "1.11 um",
+            "10.0 um",
+            "3.33 um"
+          ],
+          "times": [
+            "24 h"
+          ],
+          "priority": "high",
+          "mechanism": "BRAF inhibitor"
+        },
+        "Trametinib": {
+          "found": true,
+          "n_signatures": 6,
+          "doses": [
+            "0.04 um",
+            "0.12 um",
+            "0.37 um",
+            "1.11 um",
+            "10.0 um",
+            "3.33 um"
+          ],
+          "times": [
+            "24 h"
+          ],
+          "priority": "critical",
+          "mechanism": "MEK inhibitor"
+        },
+        "Cobimetinib": {
+          "found": true,
+          "n_signatures": 6,
+          "doses": [
+            "0.04 um",
+            "0.12 um",
+            "0.37 um",
+            "1.11 um",
+            "10.0 um",
+            "3.33 um"
+          ],
+          "times": [
+            "24 h"
+          ],
+          "priority": "high",
+          "mechanism": "MEK inhibitor"
+        },
+        "Binimetinib": {
+          "found": true,
+          "n_signatures": 6,
+          "doses": [
+            "0.04 um",
+            "0.12 um",
+            "0.37 um",
+            "1.11 um",
+            "10.0 um",
+            "3.33 um"
+          ],
+          "times": [
+            "24 h"
+          ],
+          "priority": "high",
+          "mechanism": "MEK inhibitor"
+        },
+        "Ulixertinib": {
+          "found": true,
+          "n_signatures": 6,
+          "doses": [
+            "0.04 um",
+            "0.12 um",
+            "0.37 um",
+            "1.11 um",
+            "10.0 um",
+            "3.33 um"
+          ],
+          "times": [
+            "24 h"
+          ],
+          "priority": "medium",
+          "mechanism": "ERK inhibitor"
+        },
+        "Dacarbazine": {
+          "found": true,
+          "n_signatures": 6,
+          "doses": [
+            "0.04 um",
+            "0.12 um",
+            "0.37 um",
+            "1.11 um",
+            "10.0 um",
+            "3.33 um"
+          ],
+          "times": [
+            "24 h"
+          ],
+          "priority": "medium",
+          "mechanism": "Alkylating agent"
+        },
+        "Temozolomide": {
+          "found": true,
+          "n_signatures": 9,
+          "doses": [
+            "0.04 um",
+            "0.12 um",
+            "0.37 um",
+            "1.11 um",
+            "10 \u00b5M",
+            "10.0 um",
+            "3.33 um"
+          ],
+          "times": [
+            "24 h",
+            "6 h"
+          ],
+          "priority": "medium",
+          "mechanism": "Alkylating agent"
+        },
+        "Paclitaxel": {
+          "found": true,
+          "n_signatures": 9,
+          "doses": [
+            "0.04 um",
+            "0.12 um",
+            "0.37 um",
+            "1.11 um",
+            "10 \u00b5M",
+            "10.0 um",
+            "3.33 um"
+          ],
+          "times": [
+            "24 h",
+            "6 h"
+          ],
+          "priority": "low",
+          "mechanism": "Microtubule"
+        },
+        "DMSO": {
+          "found": false,
+          "n_signatures": 0,
+          "doses": [],
+          "times": [],
+          "priority": "critical",
+          "mechanism": "Vehicle control"
+        },
+        "Staurosporine": {
+          "found": true,
+          "n_signatures": 17,
+          "doses": [
+            "0.04 \u00b5M",
+            "0.12 \u00b5M",
+            "0.37 \u00b5M",
+            "1.0 um",
+            "1.11 \u00b5M",
+            "10 \u00b5M",
+            "3.33 \u00b5M"
+          ],
+          "times": [
+            "24 h",
+            "6 h"
+          ],
+          "priority": "high",
+          "mechanism": "Pan-kinase"
+        }
+      }
+    },
+    "SK-MEL-28": {
+      "driver": "BRAF V600E",
+      "total_signatures": 361,
+      "drug_coverage": {
+        "Vemurafenib": {
+          "found": true,
+          "n_signatures": 1,
+          "doses": [
+            "10 \u00b5M"
+          ],
+          "times": [
+            "6 h"
+          ],
+          "priority": "critical",
+          "mechanism": "BRAF inhibitor"
+        },
+        "Dabrafenib": {
+          "found": false,
+          "n_signatures": 0,
+          "doses": [],
+          "times": [],
+          "priority": "critical",
+          "mechanism": "BRAF inhibitor"
+        },
+        "Encorafenib": {
+          "found": false,
+          "n_signatures": 0,
+          "doses": [],
+          "times": [],
+          "priority": "high",
+          "mechanism": "BRAF inhibitor"
+        },
+        "Trametinib": {
+          "found": false,
+          "n_signatures": 0,
+          "doses": [],
+          "times": [],
+          "priority": "critical",
+          "mechanism": "MEK inhibitor"
+        },
+        "Cobimetinib": {
+          "found": false,
+          "n_signatures": 0,
+          "doses": [],
+          "times": [],
+          "priority": "high",
+          "mechanism": "MEK inhibitor"
+        },
+        "Binimetinib": {
+          "found": false,
+          "n_signatures": 0,
+          "doses": [],
+          "times": [],
+          "priority": "high",
+          "mechanism": "MEK inhibitor"
+        },
+        "Ulixertinib": {
+          "found": false,
+          "n_signatures": 0,
+          "doses": [],
+          "times": [],
+          "priority": "medium",
+          "mechanism": "ERK inhibitor"
+        },
+        "Dacarbazine": {
+          "found": false,
+          "n_signatures": 0,
+          "doses": [],
+          "times": [],
+          "priority": "medium",
+          "mechanism": "Alkylating agent"
+        },
+        "Temozolomide": {
+          "found": true,
+          "n_signatures": 1,
+          "doses": [
+            "10 \u00b5M"
+          ],
+          "times": [
+            "6 h"
+          ],
+          "priority": "medium",
+          "mechanism": "Alkylating agent"
+        },
+        "Paclitaxel": {
+          "found": false,
+          "n_signatures": 0,
+          "doses": [],
+          "times": [],
+          "priority": "low",
+          "mechanism": "Microtubule"
+        },
+        "DMSO": {
+          "found": false,
+          "n_signatures": 0,
+          "doses": [],
+          "times": [],
+          "priority": "critical",
+          "mechanism": "Vehicle control"
+        },
+        "Staurosporine": {
+          "found": false,
+          "n_signatures": 0,
+          "doses": [],
+          "times": [],
+          "priority": "high",
+          "mechanism": "Pan-kinase"
+        }
+      }
+    },
+    "SK-MEL-5": {
+      "driver": "BRAF V600E",
+      "total_signatures": 0,
+      "drug_coverage": {
+        "Vemurafenib": {
+          "found": false,
+          "n_signatures": 0,
+          "doses": [],
+          "times": [],
+          "priority": "critical",
+          "mechanism": "BRAF inhibitor"
+        },
+        "Dabrafenib": {
+          "found": false,
+          "n_signatures": 0,
+          "doses": [],
+          "times": [],
+          "priority": "critical",
+          "mechanism": "BRAF inhibitor"
+        },
+        "Encorafenib": {
+          "found": false,
+          "n_signatures": 0,
+          "doses": [],
+          "times": [],
+          "priority": "high",
+          "mechanism": "BRAF inhibitor"
+        },
+        "Trametinib": {
+          "found": false,
+          "n_signatures": 0,
+          "doses": [],
+          "times": [],
+          "priority": "critical",
+          "mechanism": "MEK inhibitor"
+        },
+        "Cobimetinib": {
+          "found": false,
+          "n_signatures": 0,
+          "doses": [],
+          "times": [],
+          "priority": "high",
+          "mechanism": "MEK inhibitor"
+        },
+        "Binimetinib": {
+          "found": false,
+          "n_signatures": 0,
+          "doses": [],
+          "times": [],
+          "priority": "high",
+          "mechanism": "MEK inhibitor"
+        },
+        "Ulixertinib": {
+          "found": false,
+          "n_signatures": 0,
+          "doses": [],
+          "times": [],
+          "priority": "medium",
+          "mechanism": "ERK inhibitor"
+        },
+        "Dacarbazine": {
+          "found": false,
+          "n_signatures": 0,
+          "doses": [],
+          "times": [],
+          "priority": "medium",
+          "mechanism": "Alkylating agent"
+        },
+        "Temozolomide": {
+          "found": false,
+          "n_signatures": 0,
+          "doses": [],
+          "times": [],
+          "priority": "medium",
+          "mechanism": "Alkylating agent"
+        },
+        "Paclitaxel": {
+          "found": false,
+          "n_signatures": 0,
+          "doses": [],
+          "times": [],
+          "priority": "low",
+          "mechanism": "Microtubule"
+        },
+        "DMSO": {
+          "found": false,
+          "n_signatures": 0,
+          "doses": [],
+          "times": [],
+          "priority": "critical",
+          "mechanism": "Vehicle control"
+        },
+        "Staurosporine": {
+          "found": false,
+          "n_signatures": 0,
+          "doses": [],
+          "times": [],
+          "priority": "high",
+          "mechanism": "Pan-kinase"
+        }
+      }
+    },
+    "COLO829": {
+      "driver": "BRAF V600E",
+      "total_signatures": 0,
+      "drug_coverage": {
+        "Vemurafenib": {
+          "found": false,
+          "n_signatures": 0,
+          "doses": [],
+          "times": [],
+          "priority": "critical",
+          "mechanism": "BRAF inhibitor"
+        },
+        "Dabrafenib": {
+          "found": false,
+          "n_signatures": 0,
+          "doses": [],
+          "times": [],
+          "priority": "critical",
+          "mechanism": "BRAF inhibitor"
+        },
+        "Encorafenib": {
+          "found": false,
+          "n_signatures": 0,
+          "doses": [],
+          "times": [],
+          "priority": "high",
+          "mechanism": "BRAF inhibitor"
+        },
+        "Trametinib": {
+          "found": false,
+          "n_signatures": 0,
+          "doses": [],
+          "times": [],
+          "priority": "critical",
+          "mechanism": "MEK inhibitor"
+        },
+        "Cobimetinib": {
+          "found": false,
+          "n_signatures": 0,
+          "doses": [],
+          "times": [],
+          "priority": "high",
+          "mechanism": "MEK inhibitor"
+        },
+        "Binimetinib": {
+          "found": false,
+          "n_signatures": 0,
+          "doses": [],
+          "times": [],
+          "priority": "high",
+          "mechanism": "MEK inhibitor"
+        },
+        "Ulixertinib": {
+          "found": false,
+          "n_signatures": 0,
+          "doses": [],
+          "times": [],
+          "priority": "medium",
+          "mechanism": "ERK inhibitor"
+        },
+        "Dacarbazine": {
+          "found": false,
+          "n_signatures": 0,
+          "doses": [],
+          "times": [],
+          "priority": "medium",
+          "mechanism": "Alkylating agent"
+        },
+        "Temozolomide": {
+          "found": false,
+          "n_signatures": 0,
+          "doses": [],
+          "times": [],
+          "priority": "medium",
+          "mechanism": "Alkylating agent"
+        },
+        "Paclitaxel": {
+          "found": false,
+          "n_signatures": 0,
+          "doses": [],
+          "times": [],
+          "priority": "low",
+          "mechanism": "Microtubule"
+        },
+        "DMSO": {
+          "found": false,
+          "n_signatures": 0,
+          "doses": [],
+          "times": [],
+          "priority": "critical",
+          "mechanism": "Vehicle control"
+        },
+        "Staurosporine": {
+          "found": false,
+          "n_signatures": 0,
+          "doses": [],
+          "times": [],
+          "priority": "high",
+          "mechanism": "Pan-kinase"
+        }
+      }
+    },
+    "MALME-3M": {
+      "driver": "BRAF V600E",
+      "total_signatures": 0,
+      "drug_coverage": {
+        "Vemurafenib": {
+          "found": false,
+          "n_signatures": 0,
+          "doses": [],
+          "times": [],
+          "priority": "critical",
+          "mechanism": "BRAF inhibitor"
+        },
+        "Dabrafenib": {
+          "found": false,
+          "n_signatures": 0,
+          "doses": [],
+          "times": [],
+          "priority": "critical",
+          "mechanism": "BRAF inhibitor"
+        },
+        "Encorafenib": {
+          "found": false,
+          "n_signatures": 0,
+          "doses": [],
+          "times": [],
+          "priority": "high",
+          "mechanism": "BRAF inhibitor"
+        },
+        "Trametinib": {
+          "found": false,
+          "n_signatures": 0,
+          "doses": [],
+          "times": [],
+          "priority": "critical",
+          "mechanism": "MEK inhibitor"
+        },
+        "Cobimetinib": {
+          "found": false,
+          "n_signatures": 0,
+          "doses": [],
+          "times": [],
+          "priority": "high",
+          "mechanism": "MEK inhibitor"
+        },
+        "Binimetinib": {
+          "found": false,
+          "n_signatures": 0,
+          "doses": [],
+          "times": [],
+          "priority": "high",
+          "mechanism": "MEK inhibitor"
+        },
+        "Ulixertinib": {
+          "found": false,
+          "n_signatures": 0,
+          "doses": [],
+          "times": [],
+          "priority": "medium",
+          "mechanism": "ERK inhibitor"
+        },
+        "Dacarbazine": {
+          "found": false,
+          "n_signatures": 0,
+          "doses": [],
+          "times": [],
+          "priority": "medium",
+          "mechanism": "Alkylating agent"
+        },
+        "Temozolomide": {
+          "found": false,
+          "n_signatures": 0,
+          "doses": [],
+          "times": [],
+          "priority": "medium",
+          "mechanism": "Alkylating agent"
+        },
+        "Paclitaxel": {
+          "found": false,
+          "n_signatures": 0,
+          "doses": [],
+          "times": [],
+          "priority": "low",
+          "mechanism": "Microtubule"
+        },
+        "DMSO": {
+          "found": false,
+          "n_signatures": 0,
+          "doses": [],
+          "times": [],
+          "priority": "critical",
+          "mechanism": "Vehicle control"
+        },
+        "Staurosporine": {
+          "found": false,
+          "n_signatures": 0,
+          "doses": [],
+          "times": [],
+          "priority": "high",
+          "mechanism": "Pan-kinase"
+        }
+      }
+    },
+    "SK-MEL-2": {
+      "driver": "NRAS Q61R",
+      "total_signatures": 0,
+      "drug_coverage": {
+        "Vemurafenib": {
+          "found": false,
+          "n_signatures": 0,
+          "doses": [],
+          "times": [],
+          "priority": "critical",
+          "mechanism": "BRAF inhibitor"
+        },
+        "Dabrafenib": {
+          "found": false,
+          "n_signatures": 0,
+          "doses": [],
+          "times": [],
+          "priority": "critical",
+          "mechanism": "BRAF inhibitor"
+        },
+        "Encorafenib": {
+          "found": false,
+          "n_signatures": 0,
+          "doses": [],
+          "times": [],
+          "priority": "high",
+          "mechanism": "BRAF inhibitor"
+        },
+        "Trametinib": {
+          "found": false,
+          "n_signatures": 0,
+          "doses": [],
+          "times": [],
+          "priority": "critical",
+          "mechanism": "MEK inhibitor"
+        },
+        "Cobimetinib": {
+          "found": false,
+          "n_signatures": 0,
+          "doses": [],
+          "times": [],
+          "priority": "high",
+          "mechanism": "MEK inhibitor"
+        },
+        "Binimetinib": {
+          "found": false,
+          "n_signatures": 0,
+          "doses": [],
+          "times": [],
+          "priority": "high",
+          "mechanism": "MEK inhibitor"
+        },
+        "Ulixertinib": {
+          "found": false,
+          "n_signatures": 0,
+          "doses": [],
+          "times": [],
+          "priority": "medium",
+          "mechanism": "ERK inhibitor"
+        },
+        "Dacarbazine": {
+          "found": false,
+          "n_signatures": 0,
+          "doses": [],
+          "times": [],
+          "priority": "medium",
+          "mechanism": "Alkylating agent"
+        },
+        "Temozolomide": {
+          "found": false,
+          "n_signatures": 0,
+          "doses": [],
+          "times": [],
+          "priority": "medium",
+          "mechanism": "Alkylating agent"
+        },
+        "Paclitaxel": {
+          "found": false,
+          "n_signatures": 0,
+          "doses": [],
+          "times": [],
+          "priority": "low",
+          "mechanism": "Microtubule"
+        },
+        "DMSO": {
+          "found": false,
+          "n_signatures": 0,
+          "doses": [],
+          "times": [],
+          "priority": "critical",
+          "mechanism": "Vehicle control"
+        },
+        "Staurosporine": {
+          "found": false,
+          "n_signatures": 0,
+          "doses": [],
+          "times": [],
+          "priority": "high",
+          "mechanism": "Pan-kinase"
+        }
+      }
+    },
+    "MEL-JUSO": {
+      "driver": "NRAS Q61L",
+      "total_signatures": 0,
+      "drug_coverage": {
+        "Vemurafenib": {
+          "found": false,
+          "n_signatures": 0,
+          "doses": [],
+          "times": [],
+          "priority": "critical",
+          "mechanism": "BRAF inhibitor"
+        },
+        "Dabrafenib": {
+          "found": false,
+          "n_signatures": 0,
+          "doses": [],
+          "times": [],
+          "priority": "critical",
+          "mechanism": "BRAF inhibitor"
+        },
+        "Encorafenib": {
+          "found": false,
+          "n_signatures": 0,
+          "doses": [],
+          "times": [],
+          "priority": "high",
+          "mechanism": "BRAF inhibitor"
+        },
+        "Trametinib": {
+          "found": false,
+          "n_signatures": 0,
+          "doses": [],
+          "times": [],
+          "priority": "critical",
+          "mechanism": "MEK inhibitor"
+        },
+        "Cobimetinib": {
+          "found": false,
+          "n_signatures": 0,
+          "doses": [],
+          "times": [],
+          "priority": "high",
+          "mechanism": "MEK inhibitor"
+        },
+        "Binimetinib": {
+          "found": false,
+          "n_signatures": 0,
+          "doses": [],
+          "times": [],
+          "priority": "high",
+          "mechanism": "MEK inhibitor"
+        },
+        "Ulixertinib": {
+          "found": false,
+          "n_signatures": 0,
+          "doses": [],
+          "times": [],
+          "priority": "medium",
+          "mechanism": "ERK inhibitor"
+        },
+        "Dacarbazine": {
+          "found": false,
+          "n_signatures": 0,
+          "doses": [],
+          "times": [],
+          "priority": "medium",
+          "mechanism": "Alkylating agent"
+        },
+        "Temozolomide": {
+          "found": false,
+          "n_signatures": 0,
+          "doses": [],
+          "times": [],
+          "priority": "medium",
+          "mechanism": "Alkylating agent"
+        },
+        "Paclitaxel": {
+          "found": false,
+          "n_signatures": 0,
+          "doses": [],
+          "times": [],
+          "priority": "low",
+          "mechanism": "Microtubule"
+        },
+        "DMSO": {
+          "found": false,
+          "n_signatures": 0,
+          "doses": [],
+          "times": [],
+          "priority": "critical",
+          "mechanism": "Vehicle control"
+        },
+        "Staurosporine": {
+          "found": false,
+          "n_signatures": 0,
+          "doses": [],
+          "times": [],
+          "priority": "high",
+          "mechanism": "Pan-kinase"
+        }
+      }
+    },
+    "IPC-298": {
+      "driver": "NRAS Q61L",
+      "total_signatures": 0,
+      "drug_coverage": {
+        "Vemurafenib": {
+          "found": false,
+          "n_signatures": 0,
+          "doses": [],
+          "times": [],
+          "priority": "critical",
+          "mechanism": "BRAF inhibitor"
+        },
+        "Dabrafenib": {
+          "found": false,
+          "n_signatures": 0,
+          "doses": [],
+          "times": [],
+          "priority": "critical",
+          "mechanism": "BRAF inhibitor"
+        },
+        "Encorafenib": {
+          "found": false,
+          "n_signatures": 0,
+          "doses": [],
+          "times": [],
+          "priority": "high",
+          "mechanism": "BRAF inhibitor"
+        },
+        "Trametinib": {
+          "found": false,
+          "n_signatures": 0,
+          "doses": [],
+          "times": [],
+          "priority": "critical",
+          "mechanism": "MEK inhibitor"
+        },
+        "Cobimetinib": {
+          "found": false,
+          "n_signatures": 0,
+          "doses": [],
+          "times": [],
+          "priority": "high",
+          "mechanism": "MEK inhibitor"
+        },
+        "Binimetinib": {
+          "found": false,
+          "n_signatures": 0,
+          "doses": [],
+          "times": [],
+          "priority": "high",
+          "mechanism": "MEK inhibitor"
+        },
+        "Ulixertinib": {
+          "found": false,
+          "n_signatures": 0,
+          "doses": [],
+          "times": [],
+          "priority": "medium",
+          "mechanism": "ERK inhibitor"
+        },
+        "Dacarbazine": {
+          "found": false,
+          "n_signatures": 0,
+          "doses": [],
+          "times": [],
+          "priority": "medium",
+          "mechanism": "Alkylating agent"
+        },
+        "Temozolomide": {
+          "found": false,
+          "n_signatures": 0,
+          "doses": [],
+          "times": [],
+          "priority": "medium",
+          "mechanism": "Alkylating agent"
+        },
+        "Paclitaxel": {
+          "found": false,
+          "n_signatures": 0,
+          "doses": [],
+          "times": [],
+          "priority": "low",
+          "mechanism": "Microtubule"
+        },
+        "DMSO": {
+          "found": false,
+          "n_signatures": 0,
+          "doses": [],
+          "times": [],
+          "priority": "critical",
+          "mechanism": "Vehicle control"
+        },
+        "Staurosporine": {
+          "found": false,
+          "n_signatures": 0,
+          "doses": [],
+          "times": [],
+          "priority": "high",
+          "mechanism": "Pan-kinase"
+        }
+      }
+    },
+    "MEWO": {
+      "driver": "WT",
+      "total_signatures": 0,
+      "drug_coverage": {
+        "Vemurafenib": {
+          "found": false,
+          "n_signatures": 0,
+          "doses": [],
+          "times": [],
+          "priority": "critical",
+          "mechanism": "BRAF inhibitor"
+        },
+        "Dabrafenib": {
+          "found": false,
+          "n_signatures": 0,
+          "doses": [],
+          "times": [],
+          "priority": "critical",
+          "mechanism": "BRAF inhibitor"
+        },
+        "Encorafenib": {
+          "found": false,
+          "n_signatures": 0,
+          "doses": [],
+          "times": [],
+          "priority": "high",
+          "mechanism": "BRAF inhibitor"
+        },
+        "Trametinib": {
+          "found": false,
+          "n_signatures": 0,
+          "doses": [],
+          "times": [],
+          "priority": "critical",
+          "mechanism": "MEK inhibitor"
+        },
+        "Cobimetinib": {
+          "found": false,
+          "n_signatures": 0,
+          "doses": [],
+          "times": [],
+          "priority": "high",
+          "mechanism": "MEK inhibitor"
+        },
+        "Binimetinib": {
+          "found": false,
+          "n_signatures": 0,
+          "doses": [],
+          "times": [],
+          "priority": "high",
+          "mechanism": "MEK inhibitor"
+        },
+        "Ulixertinib": {
+          "found": false,
+          "n_signatures": 0,
+          "doses": [],
+          "times": [],
+          "priority": "medium",
+          "mechanism": "ERK inhibitor"
+        },
+        "Dacarbazine": {
+          "found": false,
+          "n_signatures": 0,
+          "doses": [],
+          "times": [],
+          "priority": "medium",
+          "mechanism": "Alkylating agent"
+        },
+        "Temozolomide": {
+          "found": false,
+          "n_signatures": 0,
+          "doses": [],
+          "times": [],
+          "priority": "medium",
+          "mechanism": "Alkylating agent"
+        },
+        "Paclitaxel": {
+          "found": false,
+          "n_signatures": 0,
+          "doses": [],
+          "times": [],
+          "priority": "low",
+          "mechanism": "Microtubule"
+        },
+        "DMSO": {
+          "found": false,
+          "n_signatures": 0,
+          "doses": [],
+          "times": [],
+          "priority": "critical",
+          "mechanism": "Vehicle control"
+        },
+        "Staurosporine": {
+          "found": false,
+          "n_signatures": 0,
+          "doses": [],
+          "times": [],
+          "priority": "high",
+          "mechanism": "Pan-kinase"
+        }
+      }
+    },
+    "CHL-1": {
+      "driver": "WT",
+      "total_signatures": 0,
+      "drug_coverage": {
+        "Vemurafenib": {
+          "found": false,
+          "n_signatures": 0,
+          "doses": [],
+          "times": [],
+          "priority": "critical",
+          "mechanism": "BRAF inhibitor"
+        },
+        "Dabrafenib": {
+          "found": false,
+          "n_signatures": 0,
+          "doses": [],
+          "times": [],
+          "priority": "critical",
+          "mechanism": "BRAF inhibitor"
+        },
+        "Encorafenib": {
+          "found": false,
+          "n_signatures": 0,
+          "doses": [],
+          "times": [],
+          "priority": "high",
+          "mechanism": "BRAF inhibitor"
+        },
+        "Trametinib": {
+          "found": false,
+          "n_signatures": 0,
+          "doses": [],
+          "times": [],
+          "priority": "critical",
+          "mechanism": "MEK inhibitor"
+        },
+        "Cobimetinib": {
+          "found": false,
+          "n_signatures": 0,
+          "doses": [],
+          "times": [],
+          "priority": "high",
+          "mechanism": "MEK inhibitor"
+        },
+        "Binimetinib": {
+          "found": false,
+          "n_signatures": 0,
+          "doses": [],
+          "times": [],
+          "priority": "high",
+          "mechanism": "MEK inhibitor"
+        },
+        "Ulixertinib": {
+          "found": false,
+          "n_signatures": 0,
+          "doses": [],
+          "times": [],
+          "priority": "medium",
+          "mechanism": "ERK inhibitor"
+        },
+        "Dacarbazine": {
+          "found": false,
+          "n_signatures": 0,
+          "doses": [],
+          "times": [],
+          "priority": "medium",
+          "mechanism": "Alkylating agent"
+        },
+        "Temozolomide": {
+          "found": false,
+          "n_signatures": 0,
+          "doses": [],
+          "times": [],
+          "priority": "medium",
+          "mechanism": "Alkylating agent"
+        },
+        "Paclitaxel": {
+          "found": false,
+          "n_signatures": 0,
+          "doses": [],
+          "times": [],
+          "priority": "low",
+          "mechanism": "Microtubule"
+        },
+        "DMSO": {
+          "found": false,
+          "n_signatures": 0,
+          "doses": [],
+          "times": [],
+          "priority": "critical",
+          "mechanism": "Vehicle control"
+        },
+        "Staurosporine": {
+          "found": false,
+          "n_signatures": 0,
+          "doses": [],
+          "times": [],
+          "priority": "high",
+          "mechanism": "Pan-kinase"
+        }
+      }
+    }
+  },
+  "ground_truth_status": [
+    {
+      "cell_line": "A375",
+      "drug": "Vemurafenib",
+      "expected": "MAPK pathway suppression",
+      "expected_down_genes": [
+        "DUSP6",
+        "SPRY2",
+        "SPRY4",
+        "ETV4",
+        "ETV5",
+        "FOS"
+      ],
+      "expected_up_genes": [],
+      "citation": "Pratilas et al. 2009, PNAS; Joseph et al. 2010, PNAS",
+      "priority": "critical",
+      "found_in_lincs": true,
+      "n_signatures": 26
+    },
+    {
+      "cell_line": "A375",
+      "drug": "Trametinib",
+      "expected": "MAPK pathway suppression, similar signature to vemurafenib",
+      "expected_down_genes": [
+        "DUSP6",
+        "SPRY2",
+        "SPRY4",
+        "ETV4",
+        "ETV5"
+      ],
+      "expected_up_genes": [],
+      "citation": "Gilmartin et al. 2011, Clin Cancer Res",
+      "priority": "critical",
+      "found_in_lincs": true,
+      "n_signatures": 6
+    },
+    {
+      "cell_line": "SK-MEL-28",
+      "drug": "Vemurafenib",
+      "expected": "MAPK pathway suppression (another BRAF V600E line)",
+      "expected_down_genes": [
+        "DUSP6",
+        "SPRY2",
+        "ETV4",
+        "ETV5"
+      ],
+      "expected_up_genes": [],
+      "citation": "Pratilas et al. 2009, PNAS",
+      "priority": "high",
+      "found_in_lincs": true,
+      "n_signatures": 1
+    },
+    {
+      "cell_line": "MEWO",
+      "drug": "Vemurafenib",
+      "expected": "Little to no MAPK suppression (BRAF WT, expected resistance)",
+      "expected_down_genes": [],
+      "expected_up_genes": [],
+      "citation": "Joseph et al. 2010, PNAS (non-BRAF-mutant lines unresponsive)",
+      "priority": "critical",
+      "note": "This is the KEY negative control. If the tool shows strong MAPK suppression here, the pipeline is wrong.",
+      "found_in_lincs": false,
+      "n_signatures": 0
+    },
+    {
+      "cell_line": "SK-MEL-2",
+      "drug": "Trametinib",
+      "expected": "Partial MAPK suppression (NRAS-mutant, MEK-dependent)",
+      "expected_down_genes": [
+        "DUSP6",
+        "SPRY2"
+      ],
+      "expected_up_genes": [],
+      "citation": "Gilmartin et al. 2011; Solit et al. 2006",
+      "priority": "high",
+      "found_in_lincs": false,
+      "n_signatures": 0
+    }
+  ]
+}
